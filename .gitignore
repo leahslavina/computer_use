@@ -1,0 +1,9 @@
+# macOS + python
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+.venv/
+# local secrets
+.env
+*.env
